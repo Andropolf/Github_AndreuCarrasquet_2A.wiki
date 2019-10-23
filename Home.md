@@ -12,5 +12,5 @@ For this wiki will let you knwo about need for speed cars
 | Car           |               |  
 |:------------- |:-------------:| 
 | Polestar 1    | [![Polestar](https://github.com/Andropolf/Github_AndreuCarrasquet_2A/blob/master/Imagenes/Polestar.jpg?raw=true)]() | 
-| col 2 is      | centered      |  
+| Evo X      | [![Evo](https://github.com/Andropolf/Github_AndreuCarrasquet_2A/blob/master/Imagenes/b26xpwlxq0i31.jpg?raw=true)]()      |  
 | zebra stripes | are neat      |   
