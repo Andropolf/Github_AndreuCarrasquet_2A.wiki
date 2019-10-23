@@ -8,5 +8,5 @@
 | Car           |               |       
 | ------------- |:-------------:| 
 | Polestar 1  K.S Edition  | [![Polestar](https://github.com/Andropolf/Github_AndreuCarrasquet_2A/blob/master/Imagenes/Polestar.jpg?raw=true)](https://github.com/Andropolf/Github_AndreuCarrasquet_2A/wiki/Polestar-1) | 
-| Evo X K.S Edition     | ![Evo](https://github.com/Andropolf/Github_AndreuCarrasquet_2A/blob/master/Imagenes/b26xpwlxq0i31.jpg?raw=true)  |   
+| Evo X K.S Edition     | [![Evo](https://github.com/Andropolf/Github_AndreuCarrasquet_2A/blob/master/Imagenes/b26xpwlxq0i31.jpg?raw=true)](https://github.com/Andropolf/Github_AndreuCarrasquet_2A/wiki/Mitsubishi-Evo-X)  |   
 | zebra stripes | are neat      |  
