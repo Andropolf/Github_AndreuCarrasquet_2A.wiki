@@ -1,4 +1,4 @@
-# Polestar 1 khyzyl saleem
+# Polestar 1 Khyzyl Saleem
 
 | Car           | Specs         |
 | ------------- |:-------------:| 
