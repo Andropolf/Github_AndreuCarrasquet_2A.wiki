@@ -5,8 +5,8 @@
 
 ## There we have a list of the cars that are now in the game
 
-| Car           |               |       |
-| ------------- |:-------------:| -----:|
-| Polestar 1    | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Car           |               |       
+| ------------- |:-------------:| 
+| Polestar 1    | [![Polestar](https://github.com/Andropolf/Github_AndreuCarrasquet_2A/blob/master/Imagenes/Polestar.jpg?raw=true)] () | 
+| col 2 is      | centered      |   
+| zebra stripes | are neat      |  
