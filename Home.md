@@ -18,6 +18,7 @@ For this wiki will let you know about need for speed cars
 ###Requisitos PC
 
 | Sistema operativo | are neat      | are neat      | 
+| --- | --- | --- | 
 | Procesador| are neat      | are neat      | 
 | Memoria | are neat      | are neat      | 
 | Tarjeta gráfica | are neat      | are neat      | 
