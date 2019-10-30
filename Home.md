@@ -7,7 +7,7 @@
 
 This wiki is for practicing Markdown, and test wikis from Github.
 
-For this wiki will let you knwo about need for speed cars
+For this wiki will let you know about need for speed cars
 
 | Car           |               |  
 |:------------- |:-------------:| 
